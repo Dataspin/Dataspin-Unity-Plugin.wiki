@@ -24,10 +24,10 @@ If you've downloaded the entire Dataspin Analytics SDK Unity plugin via a direct
 
 When you import that package, make sure every item is checked before you click "Import" on the bottom right.
 
-*Note: If you don't need examples you can remove/don't import following folders: 
-+/uGUI/
-+/Plugins/UI/
-+/Dataspin/Example/
+** Note: If you don't need examples you can remove/don't import following folders: **
++ /uGUI/
++ /Plugins/UI/
++ /Dataspin/Example/
 
 ###Dataspin Analytics SDK and the Unity
 
