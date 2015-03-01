@@ -7,6 +7,7 @@ The Dataspin Analytics SDK is broken up into two core sections and will get you 
     + [Register Custom Event] (https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-API#register-custom-event)
     + [Purchase Item] (https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-API#purchase-item)
 * [Listeners](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-API#listeners) - receiving responses from server
+    +[Example](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-API#example)
 
 ***
 
@@ -49,6 +50,19 @@ Sends info about action taken by user to server. Parameter `custom_event` is man
 
 Purchases desired item. Parameter `item_name ` is mandatory and should be equal to item name. `Amount` is optional, default is 1. Use it when user buys more than one item at once.
 
+***
+
+#####Get Items
+`GetItems()`
+
+Starts request asking for all items available on Dataspin platform. When data is received, event `<List<DataspinItem>> OnItemsRetrieved` will be fired.
+
+
+#####Get Custom Events
+`GetCustomEvents()`
+
+Starts request asking for all custom events available on Dataspin platform. When data is received, event `<List<DataspinCustomEvent>> OnCustomEventListRetrieved` will be fired.
+
 
 ##Listeners
 
@@ -70,3 +84,40 @@ private void OnSessionStarted() {
     Debug.Log("Session started!");
 }
 ```
+
+#### DataspinManager exposes following events:
+
+#####On User Registered
+`public static event Action<string> OnUserRegistered;`
+
+Fired when user is registered succesfully. Contains Dataspin user_uuid.
+
+***
+
+#####On Device Registered
+`public static event Action<string> OnDeviceRegistered;`
+
+Fired when device is registered succesfully. Contains Dataspin device_uuid.
+
+***
+
+#####On Session Started
+`public static event Action OnSessionStarted;`
+
+Fired when session is started.
+
+***
+
+#####On Event Registered
+`public static event Action OnEventRegistered`
+
+Fired when event has been registered succesfully.
+
+***
+
+#####On Item Purchased
+`public static event Action<DataspinItem> OnItemPurchased`
+
+Fired when item has been purchased succesfully. Contains just purchased `DataspinItem`.
+
+***
