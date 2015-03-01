@@ -59,3 +59,6 @@ Ex.
 
 or just 
 `DataspinManager.Instance.RegisterUser();`
+
+If user was already registered, `DataspinManager.Instance.RegisterUser()` will fetch player_uuid from local storage. It's mandatory to use this function at the beginning of Dataspin Analytics SDK lifecycle. 
+
