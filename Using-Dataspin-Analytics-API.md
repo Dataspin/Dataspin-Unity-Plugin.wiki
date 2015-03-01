@@ -16,6 +16,7 @@ All of the methods listed below are non-static members of the DataspinManager cl
 
 Registers an user, parameters `name, surname and email` are optional. 
 
+***
 
 #####Register Device
 `RegisterDevice(string notification_id = "")`
