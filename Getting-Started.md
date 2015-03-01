@@ -55,8 +55,7 @@ As I mentioned before, at first we need to register user. We do that simply with
 
 Ex.
 
-`DataspinManager.Instance.RegisterUser("John", "Appleseed", "john@dataspin.io");
+`DataspinManager.Instance.RegisterUser("John", "Appleseed", "john@dataspin.io");`
 
 or just 
-
-DataspinManager.Instance.RegisterUser();`
+`DataspinManager.Instance.RegisterUser();`
