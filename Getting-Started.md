@@ -101,5 +101,6 @@ private void OnDisable() {
 private void OnDeviceRegistered(string device_uuid) {
     DataspinManager.Instance.StartSession();
 }
+```
 
 From this point server is measuring session and we can move on to other requests.
