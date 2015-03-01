@@ -50,8 +50,13 @@ All of the methods listed below are non-static members of the DataspinManager cl
 In order to register all users purchases, events and actions, first there must be created user and device in Dataspin database. Each user and device should be registered in DB only one time, Dataspin SDK manages that by storing `player UUID` and `device UUID` on local storage using Unity `PlayerPrefs`. 
 
 As I mentioned before, at first we need to register user. We do that simply with following method:
+
 `DataspinManager.Instance.RegisterUser(string name = "", string surname = "", string email = "");`
-Eg.
+
+Ex.
+
 `DataspinManager.Instance.RegisterUser("John", "Appleseed", "john@dataspin.io");
+
 or just 
+
 DataspinManager.Instance.RegisterUser();`
