@@ -12,30 +12,30 @@ All of the methods listed below are non-static members of the DataspinManager cl
 #### DataspinManager class exposes following methods:
 
 #####Register User
-+ `RegisterUser(string name = "", string surname = "", string email = "")`
+`RegisterUser(string name = "", string surname = "", string email = "")`
 
 Registers an user, parameters `name, surname and email` are optional. 
 
 
 #####Register Device
-+ `RegisterDevice(string notification_id = "")`
+`RegisterDevice(string notification_id = "")`
 
 Registers a device, parameter `notification_id` is optional and stands for Google Cloud Messaging id, Apple Push Token or whatever is responsible for sending push notifications.
 
 
 #####Start Session
-+ `StartSession()`
+`StartSession()`
 
 Starts session.
 
 
 #####Register Custom Event
-+ `RegisterCustomEvent(string custom_event, string extraData = null)`
+`RegisterCustomEvent(string custom_event, string extraData = null)`
 
 Sends info about action taken by user to server. Parameter `custom_event` is mandatory and should be events internal id. We'll cover that a bit later. Parameter `extraData` is not necessary and if sent, should be in json format. We recommend creating generic Dictionary and parsing it with MiniJSON.
 
 
 #####Purchase Item
-+ `PurchaseItem(string item_name, int amount = 1)`
+`PurchaseItem(string item_name, int amount = 1)`
 
 Purchases desired item. Parameter `item_name ` is mandatory and should be equal to item name. `Amount` is optional, default is 1. Use it when user buys more than one item at once.
