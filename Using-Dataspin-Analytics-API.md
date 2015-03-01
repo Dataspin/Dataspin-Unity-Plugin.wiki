@@ -23,18 +23,21 @@ Registers an user, parameters `name, surname and email` are optional.
 
 Registers a device, parameter `notification_id` is optional and stands for Google Cloud Messaging id, Apple Push Token or whatever is responsible for sending push notifications.
 
+***
 
 #####Start Session
 `StartSession()`
 
 Starts session.
 
+***
 
 #####Register Custom Event
 `RegisterCustomEvent(string custom_event, string extraData = null)`
 
 Sends info about action taken by user to server. Parameter `custom_event` is mandatory and should be events internal id. We'll cover that a bit later. Parameter `extraData` is not necessary and if sent, should be in json format. We recommend creating generic Dictionary and parsing it with MiniJSON.
 
+***
 
 #####Purchase Item
 `PurchaseItem(string item_name, int amount = 1)`
