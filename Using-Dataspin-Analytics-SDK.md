@@ -15,7 +15,7 @@ The Dataspin Analytics SDK is broken up into two core sections and will get you 
     + [On Item Purchased](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-SDK#on-item-purchased)
     + [On Items Retrieved](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-SDK#on-items-retrieved)
     + [On Custom Events Retrieved](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-SDK#on-custom-events-retrieved)
-
+    + [On Error Occurred](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-SDK#on-error-occured)
 
 ***
 
@@ -141,5 +141,12 @@ Fired when items list has been fetched from server. Contains List with `Dataspin
 `public static event Action<List<DataspinCustomEvent>> OnCustomEventsRetrieved;`
 
 Fired when custom events list has been fetched from server. Contains List with `DataspinCustomEvent`s.
+
+***
+
+#####On Error Occured
+`public static event Action<DataspinError> OnErrorOccured;`
+
+Fired when something went wrong with client<->server communication. Contains DataspinError with all information about error.
 
 ***
