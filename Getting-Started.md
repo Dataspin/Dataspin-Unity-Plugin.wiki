@@ -105,4 +105,4 @@ private void OnDeviceRegistered(string device_uuid) {
 
 From this point server is measuring session and we can move on to other requests.
 
-## Next: [Using Dataspin Analytics SDK](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-API)
+## Next: [Using Dataspin Analytics SDK](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-SDK)
