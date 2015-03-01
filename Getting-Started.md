@@ -66,13 +66,13 @@ As soon as user gets registered, we should register also his device. To do that,
 
 To do that, we need to subscribe for `Action<string> DataspinManager.OnUserRegistered`. We do that simply:
 
-`private void OnEnable() {'
-`    DataspinManager.OnUserRegistered += OnUserRegistered;`
-`}`
-`private void OnDisable() {`
-`    DataspinManager.OnUserRegistered -= OnUserRegisered;`
-`}`
-`private void OnUserRegistered(string player_uuid) {`
-`    Debug.Log("OnUserRegistered");`
-`    DataspinManager.Instance.RegisterDevice(<GCM_ID or APN>);`
-`}`
+    private void OnEnable() {
+    DataspinManager.OnUserRegistered += OnUserRegistered;
+    }
+    private void OnDisable() {
+    DataspinManager.OnUserRegistered -= OnUserRegisered;
+    }
+    private void OnUserRegistered(string player_uuid) {
+    Debug.Log("OnUserRegistered");
+    DataspinManager.Instance.RegisterDevice(<GCM_ID or APN>);
+    }
