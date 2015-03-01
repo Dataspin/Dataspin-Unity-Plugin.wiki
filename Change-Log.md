@@ -2,7 +2,7 @@
 
 
 
-####Version 0.1
+####Version 0.11
 * Added OnItemPurchased callback
 * Improved Example Scene
 * Code cleaned a bit
