@@ -54,11 +54,11 @@ In order to register all users purchases, events and actions, first there must b
 
 As I mentioned before, at first we need to register user. We do that simply with following method:
 
-`void DataspinManager.Instance.RegisterUser(string name = "", string surname = "", string email = "");`
+`DataspinManager.Instance.RegisterUser(string name = "", string surname = "", string email = "");`
 
 Ex.
 
-`DataspinManager.Instance.RegisterUser("John", "Appleseed", "john@dataspin.io");`
+`DataspinManager.Instance.RegisterUser("John", "Appleseed", "john@ds.io");`
 
 or just 
 `DataspinManager.Instance.RegisterUser();`
@@ -99,3 +99,5 @@ private void OnDisable() {
 private void OnDeviceRegistered(string device_uuid) {
     DataspinManager.Instance.StartSession();
 }
+
+From this point server is measuring session and we can move on to other requests.
