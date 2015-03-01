@@ -38,3 +38,20 @@ After these files have been imported into your project, you need to drag and dro
 ![Dataspin Project View](http://i57.tinypic.com/2lvl9gi.png)
 
 Select DataspinManager prefab in Hierarchy, take a look at the Inspector, and set the parameters on the prefab for the `DataspinManager.cs` script. 
+
+##Basic Requests and response handling
+
+This section will walk you how to make requests and listen to response with Dataspin Analytics SDK.
+
+All of the methods listed below are non-static members of the DataspinManager class and should be called like DataspinManager.Instance.MethodName(). These methods can be called in any C# or Javascript script. The DataspinManager class will only be recognized by scripts if DataspinManager exists in the Dataspin/Scripts folder, which will happen by default when you import the Dataspin Analytics SDK assets.
+
+###Registering User and Device
+
+In order to register all users purchases, events and actions, first there must be created user and device in Dataspin database. Each user and device should be registered in DB only one time, Dataspin SDK manages that by storing `player UUID` and `device UUID` on local storage using Unity `PlayerPrefs`. 
+
+As I mentioned before, at first we need to register user. We do that simply with following method:
+`DataspinManager.Instance.RegisterUser(string name = "", string surname = "", string email = "");`
+Eg.
+`DataspinManager.Instance.RegisterUser("John", "Appleseed", "john@dataspin.io");
+or just 
+DataspinManager.Instance.RegisterUser();`
