@@ -29,7 +29,6 @@ When you import that package, make sure every item is checked before you click "
 + /Plugins/UI/
 + /Dataspin/Example/
 
-***
 
 ###Dataspin Analytics SDK and the Unity
 
@@ -40,6 +39,8 @@ After these files have been imported into your project, you need to drag and dro
 Select DataspinManager prefab in Hierarchy, take a look at the Inspector, and set the parameters on the prefab for the `DataspinManager.cs` script. 
 
 ![Dataspin Prefab Coniguration](http://i59.tinypic.com/10mufwm.png)
+
+***
 
 ##Basic Requests and response handling
 
@@ -67,6 +68,7 @@ If user was already registered, `DataspinManager.Instance.RegisterUser()` will f
 As soon as user gets registered, we should register also his device. To do that, we need to know when request was executed succesfully and after that fire `void DataspinManager.Instance.RegisterDevice(string notification_id = "")`.
 
 To do that, we need to subscribe for `Action<string> DataspinManager.OnUserRegistered`. We do that simply:
+    
     using Dataspin;
     private void OnEnable() {
         DataspinManager.OnUserRegistered += OnUserRegistered;
