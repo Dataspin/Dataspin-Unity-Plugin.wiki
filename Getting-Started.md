@@ -51,7 +51,7 @@ In order to register all users purchases, events and actions, first there must b
 
 As I mentioned before, at first we need to register user. We do that simply with following method:
 
-`DataspinManager.Instance.RegisterUser(string name = "", string surname = "", string email = "");`
+`void DataspinManager.Instance.RegisterUser(string name = "", string surname = "", string email = "");`
 
 Ex.
 
@@ -60,5 +60,19 @@ Ex.
 or just 
 `DataspinManager.Instance.RegisterUser();`
 
-If user was already registered, `DataspinManager.Instance.RegisterUser()` will fetch player_uuid from local storage. It's mandatory to use this function at the beginning of Dataspin Analytics SDK lifecycle. 
+If user was already registered, `DataspinManager.Instance.RegisterUser()` will fetch player_uuid from local storage. ** It's mandatory to use this function at the beginning of Dataspin Analytics SDK lifecycle. **
 
+As soon as user gets registered, we should register also his device. To do that, we need to know when request was executed succesfully and after that fire `void DataspinManager.Instance.RegisterDevice(string notification_id = "")`.
+
+To do that, we need to subscribe for `Action<string> DataspinManager.OnUserRegistered`. We do that simply:
+
+`private void OnEnable() {'
+`    DataspinManager.OnUserRegistered += OnUserRegistered;`
+`}`
+`private void OnDisable() {`
+`    DataspinManager.OnUserRegistered -= OnUserRegisered;`
+`}`
+`private void OnUserRegistered(string player_uuid) {`
+`    Debug.Log("OnUserRegistered");`
+`    DataspinManager.Instance.RegisterDevice(<GCM_ID or APN>);`
+`}`
