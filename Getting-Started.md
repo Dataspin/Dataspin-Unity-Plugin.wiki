@@ -62,7 +62,7 @@ Ex.
 or just 
 `DataspinManager.Instance.RegisterUser();`
 
-If user was already registered, `DataspinManager.Instance.RegisterUser()` will fetch player_uuid from local storage. ** It's mandatory to use this function at the beginning of Dataspin Analytics SDK lifecycle. **
+If user was already registered, `DataspinManager.Instance.RegisterUser()` will fetch player_uuid from local storage. **It's mandatory to use this function at the beginning of Dataspin Analytics SDK lifecycle.**
 
 As soon as user gets registered, we should register also his device. To do that, we need to know when request was executed succesfully and after that fire `void DataspinManager.Instance.RegisterDevice(string notification_id = "")`.
 
@@ -80,3 +80,5 @@ To do that, we need to subscribe for `Action<string> DataspinManager.OnUserRegis
         Debug.Log("OnUserRegistered");
         DataspinManager.Instance.RegisterDevice(<GCM_ID or APN>);
     }
+
+**It's mandatory to use this function at the beginning of Dataspin Analytics SDK lifecycle after registering user and before Starting session**
