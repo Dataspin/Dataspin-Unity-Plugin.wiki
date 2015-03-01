@@ -5,3 +5,5 @@ This repository contains the Dataspin SDK for Unity3D game engine. The Dataspin 
 In order to use Dataspin, **you need a developer secret/API Key**. To get these, please sign up at [Dataspin](http://dataspin.io/signup).
 
 *Note: If you're upgrading from an earlier version, please refer to the [Change Log](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Change-Log) for upgrade instructions.*
+
+# Let's Start: [Getting Started](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Getting-Started)
