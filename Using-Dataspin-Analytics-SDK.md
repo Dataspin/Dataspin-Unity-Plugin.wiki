@@ -12,7 +12,7 @@ The Dataspin Analytics SDK is broken up into two core sections and will get you 
 
 ##Requests
 
-All of the methods listed below are non-static members of the DataspinManager class and should be called like Dataspin.Instance.MethodName(). These methods can be called in any C# or Javascript script. The DataspinManager class will only be recognized by Javascript scripts if DataspinManager.cs exists in the Plugins/Dataspin folder
+All of the methods listed below are non-static members of the DataspinManager class and should be called like Dataspin.Instance.MethodName(). These methods can be called in any C# or Javascript script. The DataspinManager class will only be recognized by Javascript scripts if DataspinManager.cs exists in the Plugins/Dataspin folder.
 
 #### DataspinManager class exposes following methods:
 
@@ -48,3 +48,25 @@ Sends info about action taken by user to server. Parameter `custom_event` is man
 `PurchaseItem(string item_name, int amount = 1)`
 
 Purchases desired item. Parameter `item_name ` is mandatory and should be equal to item name. `Amount` is optional, default is 1. Use it when user buys more than one item at once.
+
+
+##Listeners
+
+When data is received from server, `DataspinManager` fires an event containing all important data. To receive that data, we must subscribe to these callbacks. 
+
+Example:
+```
+using Dataspin;
+...
+private void OnEnable() {
+    DataspinManager.OnSessionStarted += OnSessionStarted;
+}
+
+private void OnDisable() {
+    DataspinManager.OnSessionStarted -= OnSessionStarted;
+}
+
+private void OnSessionStarted() {
+    Debug.Log("Session started!");
+}
+```
