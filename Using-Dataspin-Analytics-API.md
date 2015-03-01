@@ -9,6 +9,7 @@ All of the methods listed below are non-static members of the DataspinManager cl
 
 #### DataspinManager class exposes following methods:
 + `RegisterUser(string name = "", string surname = "", string email = "");`
+
 Registers an user, parameters name, surname and mail are optional. 
 
 
