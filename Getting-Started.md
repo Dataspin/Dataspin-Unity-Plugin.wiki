@@ -39,6 +39,8 @@ After these files have been imported into your project, you need to drag and dro
 
 Select DataspinManager prefab in Hierarchy, take a look at the Inspector, and set the parameters on the prefab for the `DataspinManager.cs` script. 
 
+![Dataspin Prefab Coniguration](http://i59.tinypic.com/10mufwm.png)
+
 ##Basic Requests and response handling
 
 This section will walk you how to make requests and listen to response with Dataspin Analytics SDK.
@@ -67,12 +69,14 @@ As soon as user gets registered, we should register also his device. To do that,
 To do that, we need to subscribe for `Action<string> DataspinManager.OnUserRegistered`. We do that simply:
 
     private void OnEnable() {
-    DataspinManager.OnUserRegistered += OnUserRegistered;
+        DataspinManager.OnUserRegistered += OnUserRegistered;
     }
+    
     private void OnDisable() {
-    DataspinManager.OnUserRegistered -= OnUserRegisered;
+        DataspinManager.OnUserRegistered -= OnUserRegisered;
     }
+    
     private void OnUserRegistered(string player_uuid) {
-    Debug.Log("OnUserRegistered");
-    DataspinManager.Instance.RegisterDevice(<GCM_ID or APN>);
+        Debug.Log("OnUserRegistered");
+        DataspinManager.Instance.RegisterDevice(<GCM_ID or APN>);
     }
