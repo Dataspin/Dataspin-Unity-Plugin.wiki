@@ -3,7 +3,7 @@ This document will walk you through a basic Dataspin Analytics SDK integration. 
 * [Download and Installation](https://github.com/Precel/Dataspin_2.0-Unity-Plugin/wiki/Getting-Started#download-and-installation)
     + [Installing the Unity plugin](https://github.com/Precel/Dataspin_2.0-Unity-Plugin/wiki/Getting-Started#installing-the-unity-plugin)
     + [Dataspin Analytics SDK and the Unity](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Getting-Started#Dataspin-Analytics-SDK-and-the-Unity)
-* [Basic Requests and response handling](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Getting-Started#Basic-Requests-and-response-handling)
+* [Basic Requests and response handling](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Getting-Started#basic-requests-and-response-handling)
     + [Registering User and Device](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Getting-Started#registering-user-and-device)
     + [Starting Session](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Getting-Started#starting-session)
 
