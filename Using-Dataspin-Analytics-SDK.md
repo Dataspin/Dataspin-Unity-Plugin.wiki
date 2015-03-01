@@ -7,7 +7,14 @@ The Dataspin Analytics SDK is broken up into two core sections and will get you 
     + [Register Custom Event] (https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-API#register-custom-event)
     + [Purchase Item] (https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-API#purchase-item)
 * [Listeners](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-API#listeners) - receiving responses from server
-    +[Example](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-API#example)
+    + [On User Registered](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-API#on-user-registered)
+    + [On Device Registered](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-API#on-device-registered)
+    + [On Session Started](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-API#on-session-started)
+    + [On Event Registered](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-API#on-event-registered)
+    + [On Item Purchased](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-API#on-item-purchased)
+    + [On Items Retrieved](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-API#on-items-retrieved)
+    + [On Custom Events Retrieved](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-API#on-custom-events-retrieved)
+
 
 ***
 
@@ -119,5 +126,19 @@ Fired when event has been registered succesfully.
 `public static event Action<DataspinItem> OnItemPurchased`
 
 Fired when item has been purchased succesfully. Contains just purchased `DataspinItem`.
+
+***
+
+#####On Items Retrieved
+`public static event Action<List<DataspinItem>> OnItemsRetrieved`
+
+Fired when items list has been fetched from server. Contains List with `DataspinItem`s available for purchase.
+
+***
+
+#####On Custom Events Retrieved
+`public static event Action<List<DataspinCustomEvent>> OnCustomEventsRetrieved;`
+
+Fired when custom events list has been fetched from server. Contains List with `DataspinCustomEvent`s.
 
 ***
