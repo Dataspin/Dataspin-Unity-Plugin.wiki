@@ -76,7 +76,7 @@ Starts request asking for all custom events available on Dataspin platform. When
 
 When data is received from server, `DataspinManager` fires an event containing all important data. To receive that data, we must subscribe to these callbacks. 
 
-Example:
+#### Example:
 ```
 using Dataspin;
 ...
