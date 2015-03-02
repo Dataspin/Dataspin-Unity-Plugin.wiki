@@ -1,6 +1,6 @@
 DataspinItem and DataspinCustomEvent are special classes tailored for better SDK management. 
 
-* [DataspinItem]
+* [DataspinItem](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/DataspinItem-and-DataspinCustomEvent#dataspinitem)
 * [DataspinCustomEvent]
 
 ***
@@ -16,4 +16,3 @@ DataspinItem is class containing all information about Dataspin item in easy to 
 `DataspinItem.InternalId`
 
 Contains item internal ID. This is used to purchase items.
-
