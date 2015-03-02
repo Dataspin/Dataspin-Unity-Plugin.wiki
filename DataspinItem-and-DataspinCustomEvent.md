@@ -5,13 +5,13 @@ DataspinItem and DataspinCustomEvent are special classes tailored for better SDK
 
 ***
 
-### DataspinItem
+## DataspinItem
 
 DataspinItem is class containing all information about Dataspin item in easy to understand an accessible form.
 
-##### DataspinItem exposes following methods and fields:
+#### DataspinItem exposes following methods and fields:
 
-###### Internal Id
+##### Internal Id
 
 `DataspinItem.InternalId`
 
