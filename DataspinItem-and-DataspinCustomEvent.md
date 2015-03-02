@@ -13,6 +13,24 @@ DataspinItem is class containing all information about Dataspin item in easy to 
 
 ##### Internal Id
 
-`DataspinItem.InternalId`
+`string DataspinItem.InternalId`
 
 Contains item internal ID. This is used to purchase items.
+
+***
+
+##### Full Name
+
+`string DataspinItem.FullName`
+
+Contains item Full Name.
+
+***
+
+##### Price
+
+`float DataspinItem.Price`
+
+Contains item Price
+
+***
