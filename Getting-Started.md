@@ -40,7 +40,11 @@ After these files have been imported into your project, you need to drag and dro
 
 Select DataspinManager prefab in Hierarchy, take a look at the Inspector, and set the parameters on the prefab for the `DataspinManager.cs` script. 
 
-![Dataspin Prefab Coniguration](http://i59.tinypic.com/10mufwm.png)
+![Dataspin Prefab Coniguration](http://i58.tinypic.com/35kjwgw.jpg)
+
++ Client Name is basiclty your subdomain name. If log into your Dataspin console, your client_name should be in url eg. imawesomeclient.dataspin.io
++ API Key/App Secret can be obtained from Dataspin Console in game setting section
++ App Version - self-explanatory, must be first set in Dataspin Console. If not, requests would not work.
 
 ***
 
