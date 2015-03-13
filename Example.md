@@ -18,7 +18,7 @@ public class DataspinExample : MonoBehaviour {
 	}
 
 	private void OnDisable() {
-		//Unsubscribe when we delete GameObject or enter other scene
+		//Unsubscribe when GameObject is deleted or scene changes
 		DataspinManager.OnUserRegistered -= OnUserRegistered;
 		DataspinManager.OnDeviceRegistered -= OnDeviceRegistered;
 		DataspinManager.OnSessionStarted -= OnSessionStarted;
@@ -43,29 +43,29 @@ public class DataspinExample : MonoBehaviour {
 		DataspinManager.Instance.StartSession();
 	}
 
-	//Called only when Session is started = OnSessionStarted event is triggered.
+	//Called only when session is started = OnSessionStarted event is triggered.
 	private void OnSessionStarted() {
 		//When session has been started successfully, we can fetch Dataspin Items list
 		DataspinManager.Instance.GetItems();
 	}
 
-	//This function is called only when OnItemsRetrieved events is fired.
+	//This function is called only when OnItemsRetrieved event is triggered.
 	private void OnItemsListFetched(List<DataspinItem> itemsList) {
 		//We received list on DataspinItems, now we can print them
 		foreach(DataspinItem item in itemsList) {
 			Debug.Log(item.ToString());
 		}
 
-		//We can also try doing that by accessing public variable of DataspinManager
+		//We can also try doing that by accessing a public variable of DataspinManager
 		foreach(DataspinItem item in DataspinManager.Instance.Items) {
 			Debug.Log(item.ToString());
 		}
 
-		//Now, let's try buying first item from list
+		//Now, let's try buying the first item from the list
 		DataspinManager.Instance.PurchaseItem(itemsList[0].FullName);
 	}
 
-	//This event is fired, when item has been purchased. Contains just bought DataspinItem
+	//This event is fired when item has been purchased. Contains the DataspinItem just purchased
 	private void OnItemPurchased(DataspinItem item) {
 		//Congrats, item bought!
 		Debug.Log("Just bought "+item.FullName+, "ID: "+item.Identifier+", Amount:"+item.Amount+", Custom parameters: "+item.Parameters);
