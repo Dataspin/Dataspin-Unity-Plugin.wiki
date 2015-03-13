@@ -20,13 +20,13 @@ By downloading Dataspin Analytics SDK, you agree to our Developer Terms of Use.
 
 ###Installing the Unity plugin
 
-If you've downloaded the entire Dataspin Analytics SDK Unity plugin via a direct download or via github, you'll see the following directory structure:
+If you've downloaded the entire Dataspin Analytics SDK Unity plugin via direct download or via github, you'll see the following directory structure:
 
 ![Dataspin Unitypackage](http://i62.tinypic.com/2s9973k.png)
 
 When you import that package, make sure every item is checked before you click "Import" on the bottom right.
 
-`Note: If you don't need examples you can remove/don't import following folders:`
+`Note: If you don't need examples, you can remove / don't need to import the following folders:`
 + /uGUI/
 + /Plugins/UI/
 + /Dataspin/Example/
@@ -42,15 +42,15 @@ Select DataspinManager prefab in Hierarchy, take a look at the Inspector, and se
 
 ![Dataspin Prefab Coniguration](http://i58.tinypic.com/35kjwgw.jpg)
 
-+ Client Name is basiclty your subdomain name. If log into your Dataspin console, your client_name should be in url eg. imawesomeclient.dataspin.io
-+ API Key/App Secret can be obtained from Dataspin Console in game setting section
++ Client Name is basically your subdomain name. If you log into your Dataspin console, your client_name should be in the url, eg. imawesomeclient.dataspin.io
++ API Key/App Secret can be obtained from the Dataspin Console in game setting section
 + App Version - self-explanatory, must be first set in Dataspin Console. If not, requests would not work.
 
 ***
 
 ##Basic Requests and response handling
 
-This section will walk you how to make requests and listen to response with Dataspin Analytics SDK.
+This section will walk you through how to make requests and listen to responses with Dataspin Analytics SDK.
 
 All of the methods listed below are non-static members of the DataspinManager class and should be called like DataspinManager.Instance.MethodName(). These methods can be called in any C# or Javascript script. The DataspinManager class will only be recognized by scripts if DataspinManager exists in the Dataspin/Scripts folder, which will happen by default when you import the Dataspin Analytics SDK assets.
 
