@@ -71,9 +71,9 @@ or just
 
 As soon as a user gets registered, their device needs to be registered too. To do that, we need to know when the user was successfully registered and fire `void DataspinManager.Instance.RegisterDevice(string notification_id = "", string carrier_name = "")`.
 
-If you are using Android you can leave carrier_name parameter blank, Native plugin will catch that for you.
+If you are using Android, you can leave carrier_name parameter blank, the native Android plugin will catch that for you.
 
-To do that, we need to subscribe for `Action<string> DataspinManager.OnUserRegistered`. We do that simply:
+To register device, you need to subscribe for `Action<string> DataspinManager.OnUserRegistered`. It's very simple:
     
     using Dataspin;
     private void OnEnable() {
@@ -89,10 +89,10 @@ To do that, we need to subscribe for `Action<string> DataspinManager.OnUserRegis
         DataspinManager.Instance.RegisterDevice(<GCM_ID or APN>);
     }
 
-**It's mandatory to use this function at the beginning of Dataspin Analytics SDK lifecycle after registering user and before Starting session**
+**It's mandatory to use this function at the beginning of the Dataspin Analytics SDK lifecycle after registering user and before starting session**
 
 ###Starting Session
-As soon as user and device and his device is registered we can start session. We do that with following code:
+As soon as user and device are registered we can start session: 
 ```
 using Dataspin;
 ...
@@ -107,6 +107,6 @@ private void OnDeviceRegistered(string device_uuid) {
 }
 ```
 
-From this point server is measuring session and we can move on to other requests.
+From now on the server is recording session data and we can move on to other requests.
 
 ## Next: [Using Dataspin Analytics SDK](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-SDK)
