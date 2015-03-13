@@ -56,12 +56,12 @@ public class DataspinExample : MonoBehaviour {
 			Debug.Log(item.ToString());
 		}
 
-		//We Can also try doing that by accessing public variable of DataspinManager
+		//We can also try doing that by accessing public variable of DataspinManager
 		foreach(DataspinItem item in DataspinManager.Instance.Items) {
 			Debug.Log(item.ToString());
 		}
 
-		//Now, lets try buying first item from list
+		//Now, let's try buying first item from list
 		DataspinManager.Instance.PurchaseItem(itemsList[0].FullName);
 	}
 
