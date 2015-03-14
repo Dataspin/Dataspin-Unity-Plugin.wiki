@@ -31,6 +31,15 @@ When you import that package, make sure every item is checked before you click "
 + /Plugins/UI/
 + /Dataspin/Example/
 
+If you are using Dataspin Analytics SDK make sure that you imported DataspinNativeHelper and include following lines in your AndroidManifest.xml file:
+```
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.READ_PHONE_STATE" />
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+<uses-permission android:name="android.permission.GET_ACCOUNTS" /> 
+```
+
+GET_ACCOUNTS permisssion is optional. If provided plugin will catch user's email for you.
 
 ###Dataspin Analytics SDK and Unity
 
