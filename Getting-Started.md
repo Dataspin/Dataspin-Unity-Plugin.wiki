@@ -31,7 +31,8 @@ When you import that package, make sure every item is checked before you click "
 + /Plugins/UI/
 + /Dataspin/Example/
 
-If you are using Dataspin Analytics SDK make sure that you imported DataspinNativeHelper and include following lines in your AndroidManifest.xml file:
+#####Note for Android users
+Make sure that you imported DataspinNativeHelper and include following lines in your AndroidManifest.xml file:
 ```
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.READ_PHONE_STATE" />
