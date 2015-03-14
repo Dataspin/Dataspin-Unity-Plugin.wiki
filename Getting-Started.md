@@ -32,7 +32,7 @@ When you import that package, make sure every item is checked before you click "
 + /Dataspin/Example/
 
 #####Note for Android users
-Make sure that you imported DataspinNativeHelper and include following lines in your AndroidManifest.xml file:
+Make sure that you imported DataspinNativeHelper and included following lines in your AndroidManifest.xml file:
 ```
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.READ_PHONE_STATE" />
