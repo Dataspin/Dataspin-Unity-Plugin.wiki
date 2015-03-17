@@ -51,12 +51,12 @@ public class DataspinExample : MonoBehaviour {
 
 	//This function is called only when OnItemsRetrieved event is triggered.
 	private void OnItemsListFetched(List<DataspinItem> itemsList) {
-		//We received list on DataspinItems, now we can print them
+		//We received the list of DataspinItems, now we can print it
 		foreach(DataspinItem item in itemsList) {
 			Debug.Log(item.ToString());
 		}
 
-		//We can also try doing that by accessing a public variable of DataspinManager
+		//We can also do that by accessing a public variable of DataspinManager
 		foreach(DataspinItem item in DataspinManager.Instance.Items) {
 			Debug.Log(item.ToString());
 		}
@@ -65,7 +65,7 @@ public class DataspinExample : MonoBehaviour {
 		DataspinManager.Instance.PurchaseItem(itemsList[0].FullName);
 	}
 
-	//This event is fired when item has been purchased. Contains the DataspinItem just purchased
+	//This event is fired when an item has been purchased. Contains the DataspinItem just purchased
 	private void OnItemPurchased(DataspinItem item) {
 		//Congrats, item bought!
 		Debug.Log("Just bought "+item.FullName+, "ID: "+item.Identifier+", Amount:"+item.Amount+", Custom parameters: "+item.Parameters);
