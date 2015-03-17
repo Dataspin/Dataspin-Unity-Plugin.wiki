@@ -21,21 +21,21 @@ The Dataspin Analytics SDK is broken up into two core sections and will get you 
 
 ##Requests
 
-All of the methods listed below are non-static members of the DataspinManager class and should be called like Dataspin.Instance.MethodName(). These methods can be called in any C# or Javascript script. The DataspinManager class will only be recognized by Javascript scripts if DataspinManager.cs exists in the Plugins/Dataspin folder.
+All the methods listed below are non-static members of the DataspinManager class and should be called in the following pattern: like Dataspin.Instance.MethodName(). These methods can be called from any C# or Javascript script classes. The DataspinManager class will only be recognized by Javascript scripts if DataspinManager.cs exists in the Plugins/Dataspin folder.
 
-#### DataspinManager class exposes following methods:
+#### DataspinManager class exposes the following methods:
 
 #####Register User
 `RegisterUser(string name = "", string surname = "", string email = "", string google_plus_id = "", string facebook_id = "", string gamecenter_id = "", bool forceUpdate = false)`
 
-Registers an user, all parameters are optional. Parameter `forceUpdate` indicates whether you would like to update current user data or create new user.  
+Registers a user, all parameters are optional. With `forceUpdate` you choose whether to update current user data or create a new user.  
 
 ***
 
 #####Register Device
 `RegisterDevice(string notification_id = "")`
 
-Registers a device, parameter `notification_id` is optional and stands for Google Cloud Messaging id, Apple Push Token or whatever is responsible for sending push notifications.
+Registers a device, the `notification_id` parameter is optional and stands for Google Cloud Messaging id, Apple Push Token or whatever is responsible for sending push notifications.
 
 ***
 
@@ -49,32 +49,32 @@ Starts session.
 #####Register Custom Event
 `RegisterCustomEvent(string custom_event, string extraData = null)`
 
-Sends info about action taken by user to server. Parameter `custom_event` is mandatory and should be events internal id. We'll cover that a bit later. Parameter `extraData` is not necessary and if sent, should be in json format. We recommend creating generic Dictionary and parsing it with MiniJSON.
+Sends info about any action taken by user. The `custom_event` parameter is mandatory and you should fill out this field with event internal id. The event internal id is obtained from the console. As for obtaining the list of all events from the console, see below. The `extraData` parameter is optional and if sent, should be in the json format. We recommend creating a generic Dictionary and parsing it with MiniJSON.
 
 ***
 
 #####Purchase Item
 `PurchaseItem(string item_name, int amount = 1)`
 
-Purchases desired item. Parameter `item_name ` is mandatory and should be equal to item name. `Amount` is optional, default is 1. Use it when user buys more than one item at once.
+Purchases a desired item. The `item_name ` parameter is mandatory and should be the same as item name. `Amount` is optional, use it when user buys more than one item at the same time, default is 1.
 
 ***
 
 #####Get Items
 `GetItems()`
 
-Starts request asking for all items available on Dataspin platform. When data is received, event `<List<DataspinItem>> OnItemsRetrieved` will be fired.
+Starts request for the list of all items available on Dataspin. When data is received, event `<List<DataspinItem>> OnItemsRetrieved` will be fired.
 
 
 #####Get Custom Events
 `GetCustomEvents()`
 
-Starts request asking for all custom events available on Dataspin platform. When data is received, event `<List<DataspinCustomEvent>> OnCustomEventListRetrieved` will be fired.
+Starts request for the list of all custom events available on Dataspin. When data is received, event `<List<DataspinCustomEvent>> OnCustomEventListRetrieved` will be fired.
 
 
 ##Listeners
 
-When data is received from server, `DataspinManager` fires an event containing all important data. To receive that data, we must subscribe to these callbacks. 
+When data is received from server, `DataspinManager` fires an event containing all relevant data. To receive the  data, you must subscribe to the following callbacks. 
 
 #### Example:
 ```
@@ -93,19 +93,19 @@ private void OnSessionStarted() {
 }
 ```
 
-#### DataspinManager exposes following events:
+#### DataspinManager exposes the following events:
 
 #####On User Registered
 `public static event Action<string> OnUserRegistered;`
 
-Fired when user is registered succesfully. Contains Dataspin user_uuid.
+Fired when user is registered successfully. Contains Dataspin user_uuid.
 
 ***
 
 #####On Device Registered
 `public static event Action<string> OnDeviceRegistered;`
 
-Fired when device is registered succesfully. Contains Dataspin device_uuid.
+Fired when device is registered successfully. Contains Dataspin device_uuid.
 
 ***
 
@@ -119,34 +119,34 @@ Fired when session is started.
 #####On Event Registered
 `public static event Action OnEventRegistered`
 
-Fired when event has been registered succesfully.
+Fired when event has been registered successfully.
 
 ***
 
 #####On Item Purchased
 `public static event Action<DataspinItem> OnItemPurchased`
 
-Fired when item has been purchased succesfully. Contains just purchased `DataspinItem`.
+Fired when item has been purchased successfully. Contains `DataspinItem` just purchased.
 
 ***
 
 #####On Items Retrieved
 `public static event Action<List<DataspinItem>> OnItemsRetrieved`
 
-Fired when items list has been fetched from server. Contains List with `DataspinItem`s available for purchase.
+Fired when the list of items has been fetched from server. Contains list of `DataspinItem`s available for purchase.
 
 ***
 
 #####On Custom Events Retrieved
 `public static event Action<List<DataspinCustomEvent>> OnCustomEventsRetrieved;`
 
-Fired when custom events list has been fetched from server. Contains List with `DataspinCustomEvent`s.
+Fired when the list of custom events has been fetched from server. Contains list of `DataspinCustomEvent`s.
 
 ***
 
-#####On Error Occured
+#####On Error Occurred
 `public static event Action<DataspinError> OnErrorOccured;`
 
-Fired when something went wrong with client<->server communication. Contains DataspinError with all information about error.
+Fired when something went wrong with client<->server communication. Contains DataspinError with all information about the error.
 
 ***
