@@ -26,9 +26,9 @@ All of the methods listed below are non-static members of the DataspinManager cl
 #### DataspinManager class exposes following methods:
 
 #####Register User
-`RegisterUser(string name = "", string surname = "", string email = "")`
+`RegisterUser(string name = "", string surname = "", string email = "", string google_plus_id = "", string facebook_id = "", string gamecenter_id = "", bool forceUpdate = false)`
 
-Registers an user, parameters `name, surname and email` are optional. 
+Registers an user, all parameters are optional. Parameter `forceUpdate` indicates whether you would like to update current user data or create new user.  
 
 ***
 
