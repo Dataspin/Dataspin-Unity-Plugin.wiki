@@ -1,4 +1,4 @@
-DataspinItem and DataspinCustomEvent are special classes tailored for better SDK management. 
+DataspinItem and DataspinCustomEvent are special classes created manage the SDK easily.  
 
 * [DataspinItem](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/DataspinItem-and-DataspinCustomEvent#dataspinitem)
 * [DataspinCustomEvent]
