@@ -1,6 +1,6 @@
 ###Welcome to the Dataspin SDK for Unity wiki
 
-This repository contains the Dataspin SDK for Unity3D game engine. The Dataspin SDK gives you oportunity to measure almost everything in your game, track each player progress and monetize your game in better way. Current version works with every possible platform.
+This repository contains the Dataspin SDK for Unity3D game engine. The Dataspin SDK gives you oportunity to measure almost everything in your game, track your players' progress and monetize your game in better way. The current version works with every platform.
 
 In order to use Dataspin, **you need a developer secret/API Key**. To get it, please sign up at [Dataspin](http://dataspin.io/signup).
 
