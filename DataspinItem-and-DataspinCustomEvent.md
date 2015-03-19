@@ -25,12 +25,48 @@ Contains item internal ID, which is used to purchase items.
 
 Contains item Full Name.
 
-***
+##### IsCoinpack
+
+`float DataspinItem.IsCoinpack`
+
+Determines whether item is consumable coinpack or an item/upgrade
+
+##### Parameters
+
+`string DataspinItem.Parameters`
+
+Contains all extra parameters about item.
 
 ##### Price
 
-`float DataspinItem.Price`
+`bool DataspinItem.Price`
 
 Contains item Price
 
+##### JSON
+
+`string DataspinItem.JsonItem `
+
+Gives access to raw JSON form of item.
+
 ***
+
+## DataspinCustomEvent
+
+DataspinCustomEvent is a class containing all information about Dataspin events in an easy-to-understand and accessible form.
+
+#### DataspinCustomEvent exposes the following methods and fields:
+
+##### Internal Id
+
+`string DataspinCustomEvent.InternalId`
+
+Contains event internal ID, which is used to register events.
+
+***
+
+##### Name
+
+`string DataspinCustomEvent.Name`
+
+Contains event Name.
