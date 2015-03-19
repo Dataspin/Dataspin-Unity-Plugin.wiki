@@ -25,11 +25,15 @@ Contains item internal ID, which is used to purchase items.
 
 Contains item Full Name.
 
+***
+
 ##### IsCoinpack
 
 `float DataspinItem.IsCoinpack`
 
 Determines whether item is consumable coinpack or an item/upgrade
+
+***
 
 ##### Parameters
 
@@ -37,11 +41,15 @@ Determines whether item is consumable coinpack or an item/upgrade
 
 Contains all extra parameters about item.
 
+***
+
 ##### Price
 
 `bool DataspinItem.Price`
 
 Contains item Price
+
+***
 
 ##### JSON
 
