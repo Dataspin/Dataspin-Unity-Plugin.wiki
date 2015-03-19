@@ -61,7 +61,7 @@ Gives access to raw JSON form of item.
 
 ##### ToString()
 
-'public string ToString()'
+`public string ToString()`
 
 Returns item info in easy to understand text form.
 
@@ -89,7 +89,7 @@ Contains event Name.
 
 ##### ToString()
 
-'public string ToString()'
+`public string ToString()`
 
 Returns event info in easy to understand text form.
 
