@@ -59,6 +59,14 @@ Gives access to raw JSON form of item.
 
 ***
 
+##### ToString()
+
+'public string ToString()'
+
+Returns item info in easy to understand text form.
+
+***
+
 ## DataspinCustomEvent
 
 DataspinCustomEvent is a class containing all information about Dataspin events in an easy-to-understand and accessible form.
@@ -78,3 +86,11 @@ Contains event internal ID, which is used to register events.
 `string DataspinCustomEvent.Name`
 
 Contains event Name.
+
+##### ToString()
+
+'public string ToString()'
+
+Returns event info in easy to understand text form.
+
+***
