@@ -34,9 +34,16 @@ Registers a user, all parameters are optional. With `forceUpdate` you choose whe
 ***
 
 #####Register Device
-`RegisterDevice(string notification_id = "")`
+`RegisterDevice(string notification_id = "", string ad_id = "")`
 
 Registers a device, the `notification_id` parameter is optional and stands for Google Cloud Messaging id, Apple Push Token or whatever is responsible for sending push notifications.
+
+***
+
+#####Register User and Device
+`RegisterUserAndDevice(string name = "", string surname = "", string email = "", string google_plus_id = "", string facebook_id = "", string gamecenter_id = "", string notification_id = "", string ad_id = "")`
+
+Registers user and device both at once, all parameters are optional.
 
 ***
 
