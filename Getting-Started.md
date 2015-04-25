@@ -83,7 +83,7 @@ As soon as a user and device gets registered, you can start session.
 
 If you are using Android, you can leave carrier_name parameter blank, the native Android plugin will catch that for you.
 
-To register device, you need to subscribe for `Action<string> DataspinManager.OnUserRegistered`. It's very simple:
+To know, when user and his device has been registered succesfully, you need to subscribe for `Action<string> DataspinManager.OnUserRegistered`. It's very simple:
     
     using Dataspin;
     private void OnEnable() {
