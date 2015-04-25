@@ -68,18 +68,18 @@ All of the methods listed below are non-static members of the DataspinManager cl
 
 For all user's purchases, events and actions to be registered, first we need user and device in the Dataspin database. You simply need to insert the following and specify the relevant parametres: 
 
-`DataspinManager.Instance.RegisterUser(string name = "", string surname = "", string email = "", string google_plus_id = "", string facebook_id = "", string gamecenter_id = "");`
+`DataspinManager.Instance.RegisterUserAndDevice(string name = "", string surname = "", string email = "", string google_plus_id = "", string facebook_id = "", string gamecenter_id = "", string notification_id = "", string ad_id = "");`
 
 Ex.
 
-`DataspinManager.Instance.RegisterUser("John", "Appleseed", "john@ds.io");`
+`DataspinManager.Instance.RegisterUserAndDevice("John", "Appleseed", "john@ds.io");`
 
-or just 
-`DataspinManager.Instance.RegisterUser();`
+or just:
+`DataspinManager.Instance.RegisterUserAndDevice();`
 
 **It's mandatory to use this function at the beginning of the Dataspin Analytics SDK lifecycle.**
 
-As soon as a user gets registered, their device needs to be registered too. To do that, we need to know when the user was successfully registered and fire `void DataspinManager.Instance.RegisterDevice(string notification_id = "", string carrier_name = "")`.
+As soon as a user and device gets registered, you can start session.
 
 If you are using Android, you can leave carrier_name parameter blank, the native Android plugin will catch that for you.
 
@@ -87,16 +87,16 @@ To register device, you need to subscribe for `Action<string> DataspinManager.On
     
     using Dataspin;
     private void OnEnable() {
-        DataspinManager.OnUserRegistered += OnUserRegistered;
+        DataspinManager.OnDeviceRegistered += OnDeviceRegistered;
     }
     
     private void OnDisable() {
-        DataspinManager.OnUserRegistered -= OnUserRegisered;
+        DataspinManager.OnDeviceRegistered -= OnDeviceRegistered;
     }
     
-    private void OnUserRegistered(string player_uuid) {
-        Debug.Log("OnUserRegistered");
-        DataspinManager.Instance.RegisterDevice(<GCM_ID or APN>);
+    private void OnDeviceRegistered(string player_uuid) {
+        Debug.Log("OnDeviceRegistered");
+        // User and his device has been succesfully registered
     }
 
 **It's mandatory to use this function at the beginning of the Dataspin Analytics SDK lifecycle after registering user and before starting session**
