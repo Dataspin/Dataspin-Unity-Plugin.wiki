@@ -67,7 +67,9 @@ Returns item info in easy to understand text form.
 
 ***
 
-## DataspinCustomEvent
+## DataspinCustomEvent 
+
+### DataspinCustomEvent is now deprecated. There is no longer need of fetching events from servers, all events are created on server in realtime. 
 
 DataspinCustomEvent is a class containing all information about Dataspin events in an easy-to-understand and accessible form.
 
@@ -92,5 +94,7 @@ Contains event Name.
 `public string ToString()`
 
 Returns event info in easy to understand text form.
+***
+
 
 ***
