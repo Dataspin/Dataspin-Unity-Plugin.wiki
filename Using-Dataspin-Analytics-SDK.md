@@ -57,7 +57,7 @@ Starts session.
 #####Register Custom Event
 `RegisterCustomEvent(string custom_event, string extraData = null)`
 
-Sends info about any action taken by user. The `custom_event` parameter is mandatory and you should fill out this field with event internal id. The event internal id is obtained from the console. As for obtaining the list of all events from the console, see below. The `extraData` parameter is optional and if sent, should be in the json format. We recommend creating a generic Dictionary and parsing it with MiniJSON.
+Sends info about any action taken by user. The `custom_event` parameter is mandatory and you should fill out this field with event internal id. The `extraData` parameter is optional and if sent, should be in the json format. We recommend creating a generic Dictionary and parsing it with MiniJSON.
 
 ***
 
@@ -74,7 +74,7 @@ Purchases a desired item. The `item_name ` parameter is mandatory and should be 
 Starts request for the list of all items available on Dataspin. When data is received, event `<List<DataspinItem>> OnItemsRetrieved` will be fired.
 
 
-#####Get Custom Events
+#####Get Custom Events [DEPRECATED]
 `GetCustomEvents()`
 
 Starts request for the list of all custom events available on Dataspin. When data is received, event `<List<DataspinCustomEvent>> OnCustomEventListRetrieved` will be fired.
@@ -145,7 +145,7 @@ Fired when the list of items has been fetched from server. Contains list of `Dat
 
 ***
 
-#####On Custom Events Retrieved
+#####On Custom Events Retrieved [DEPRECATED]
 `public static event Action<List<DataspinCustomEvent>> OnCustomEventsRetrieved;`
 
 Fired when the list of custom events has been fetched from server. Contains list of `DataspinCustomEvent`s.
