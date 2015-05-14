@@ -1,7 +1,7 @@
 DataspinItem and DataspinCustomEvent are special classes created manage the SDK easily.  
 
-* [DataspinItem](https://github.com/Dataspin/Dataspin-Unity-Plugin/wiki/DataspinItem-and-DataspinCustomEvent#dataspinitem)
-* [DataspinCustomEvent](https://github.com/Dataspin/Dataspin-Unity-Plugin/wiki/DataspinItem-and-DataspinCustomEvent#dataspincustomevent)
+* [DataspinItem](https://github.com/Dataspin/Dataspin-Unity-Plugin/wiki/DataspinItem#dataspinitem)
+* [DataspinCustomEvent DEPRECATED](https://github.com/Dataspin/Dataspin-Unity-Plugin/wiki/DataspinItem#dataspinitem)
 
 ***
 
