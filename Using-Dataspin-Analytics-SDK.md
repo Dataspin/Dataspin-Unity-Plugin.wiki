@@ -7,23 +7,23 @@ The Dataspin Analytics SDK is broken up into two core sections and will get you 
     + [Start Session] (https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-SDK#start-session)
     + [Register Custom Event] (https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-SDK#register-custom-event)
     + [Purchase Item] (https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-SDK#purchase-item)
-* [Listeners](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-SDK#listeners) - receiving responses from server
-    + [Example](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-SDK#example)
-    + [On User Registered](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-SDK#on-user-registered)
-    + [On Device Registered](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-SDK#on-device-registered)
-    + [On Session Started](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-SDK#on-session-started)
-    + [On Event Registered](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-SDK#on-event-registered)
-    + [On Item Purchased](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-SDK#on-item-purchased)
-    + [On Items Retrieved](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-SDK#on-items-retrieved)
-    + [On Custom Events Retrieved](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-SDK#on-custom-events-retrieved)
-    + [On Error Occurred](https://github.com/Dataspin/Dataspin_2.0-Unity-Plugin/wiki/Using-Dataspin-Analytics-SDK#on-error-occured)
-
 ***
 
 ##Requests
 
-All the methods listed below are non-static members of the DataspinManager class and should be called in the following pattern: like Dataspin.Instance.MethodName(). These methods can be called from any C# or Javascript script classes. The DataspinManager class will only be recognized by Javascript scripts if DataspinManager.cs exists in the Plugins/Dataspin folder.
+All the methods listed below are non-static members of the DataspinManager class and should be called in the following pattern: like Dataspin.Instance.MethodName(). These methods can be called from any Swift classes. 
 
+Dataspin methods pattern looks like this:
+```swift
+     DataspinManager.Instance.FunctionCall(parameters: parameters) { (error) in 
+     if(error) {
+     	// There was an error while executing connection
+     }
+     else {
+     	//Everything worked fine, process.
+     }
+     }
+```swift
 #### DataspinManager class exposes the following methods:
 
 #####Register User
