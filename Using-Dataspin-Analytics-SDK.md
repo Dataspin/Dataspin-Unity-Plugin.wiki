@@ -23,7 +23,7 @@ Dataspin methods pattern looks like this:
      	//Everything worked fine, process.
      }
      }
-```swift
+```
 #### DataspinManager class exposes the following methods:
 
 #####Register User
