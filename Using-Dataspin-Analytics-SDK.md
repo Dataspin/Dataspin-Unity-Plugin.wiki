@@ -15,14 +15,14 @@ All the methods listed below are non-static members of the DataspinManager class
 
 Dataspin methods pattern looks like this:
 ```swift
-     DataspinManager.Instance.FunctionCall(parameters: parameters) { (error) in 
+DataspinManager.Instance.FunctionCall(parameters: parameters) { (error) in 
      if(error) {
      	// There was an error while executing connection
      }
      else {
      	//Everything worked fine, process.
      }
-     }
+}
 ```
 #### DataspinManager class exposes the following methods:
 
