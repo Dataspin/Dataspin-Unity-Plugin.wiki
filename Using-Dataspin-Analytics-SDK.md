@@ -13,8 +13,10 @@ The Dataspin Analytics SDK is broken up into two core sections and will get you 
 
 All the methods listed below are non-static members of the DataspinManager class and should be called in the following pattern: like Dataspin.Instance.MethodName(). These methods can be called from any Swift classes. 
 
-Dataspin methods pattern looks like this:
+All Dataspin methods pattern looks like this:
 ```swift
+import DataspinSDK
+
 DataspinManager.Instance.FunctionCall(parameters: parameters) { (error) in 
      if(error) {
      	// There was an error while executing connection
@@ -26,8 +28,14 @@ DataspinManager.Instance.FunctionCall(parameters: parameters) { (error) in
 ```
 #### DataspinManager class exposes the following methods:
 
+#####Start SDK
+`Start(domainLabel.text, apiKey: apiKeyLabel.text, debugMode: debugSwitch.on, appVersion: appVersionLabel.text)`
+
+Initializes Dataspin library and starts Dataspin service. It is necessary to call this function before anything else. 
+
+
 #####Register User
-`RegisterUser(string name = "", string surname = "", string email = "", string google_plus_id = "", string facebook_id = "", string gamecenter_id = "", bool forceUpdate = false)`
+`RegisterUser(userName: nameLabel.text!, surname: surnameLabel.text!, email: emailLabel.text!, facebookId: facebookIdLabel.text!, gamecenterId: gamecenterIdLabel.text!, forceUpdate: forceUpdateSwitch.on)`
 
 Registers a user, all parameters are optional. With `forceUpdate` you choose whether to update current user data or create a new user.  
 
@@ -72,89 +80,3 @@ Purchases a desired item. The `item_name ` parameter is mandatory and should be 
 `GetItems()`
 
 Starts request for the list of all items available on Dataspin. When data is received, event `<List<DataspinItem>> OnItemsRetrieved` will be fired.
-
-
-#####Get Custom Events [DEPRECATED]
-`GetCustomEvents()`
-
-Starts request for the list of all custom events available on Dataspin. When data is received, event `<List<DataspinCustomEvent>> OnCustomEventListRetrieved` will be fired.
-
-
-##Listeners
-
-When data is received from server, `DataspinManager` fires an event containing all relevant data. To receive the  data, you must subscribe to the following callbacks. 
-
-#### Example:
-```
-using Dataspin;
-...
-private void OnEnable() {
-    DataspinManager.OnSessionStarted += OnSessionStarted;
-}
-
-private void OnDisable() {
-    DataspinManager.OnSessionStarted -= OnSessionStarted;
-}
-
-private void OnSessionStarted() {
-    Debug.Log("Session started!");
-}
-```
-
-#### DataspinManager exposes the following events:
-
-#####On User Registered
-`public static event Action<string> OnUserRegistered;`
-
-Fired when user is registered successfully. Contains Dataspin user_uuid.
-
-***
-
-#####On Device Registered
-`public static event Action<string> OnDeviceRegistered;`
-
-Fired when device is registered successfully. Contains Dataspin device_uuid.
-
-***
-
-#####On Session Started
-`public static event Action OnSessionStarted;`
-
-Fired when session is started.
-
-***
-
-#####On Event Registered
-`public static event Action OnEventRegistered`
-
-Fired when event has been registered successfully.
-
-***
-
-#####On Item Purchased
-`public static event Action<DataspinItem> OnItemPurchased`
-
-Fired when item has been purchased successfully. Contains `DataspinItem` just purchased.
-
-***
-
-#####On Items Retrieved
-`public static event Action<List<DataspinItem>> OnItemsRetrieved`
-
-Fired when the list of items has been fetched from server. Contains list of `DataspinItem`s available for purchase.
-
-***
-
-#####On Custom Events Retrieved [DEPRECATED]
-`public static event Action<List<DataspinCustomEvent>> OnCustomEventsRetrieved;`
-
-Fired when the list of custom events has been fetched from server. Contains list of `DataspinCustomEvent`s.
-
-***
-
-#####On Error Occurred
-`public static event Action<DataspinError> OnErrorOccured;`
-
-Fired when something went wrong with client<->server communication. Contains DataspinError with all information about the error.
-
-***
